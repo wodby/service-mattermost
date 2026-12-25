@@ -6,8 +6,8 @@ guidance: GUIDANCE.md
 
 options:
 - version: '11.7'
-  tag: '11.7.17'
-  digest: sha256:e0aff1abb7a1edcdb692cf541dc11ac74757707bab061de9974f910e4b6a1d96
+  tag: '11.7.18'
+  digest: sha256:712b3365aa9eeae9f1aec06e5e2145b204418294dd50a724d9ce5b1c505a2da2
   default: true
   eol: '2027-05-15T00:00:00+00:00'
 
